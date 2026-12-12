@@ -1,0 +1,175 @@
+{
+  "dataset": "Five historical RGUKT Basar notices. Stored excerpts and synthetic profiles. Academic audit only.",
+  "sources": {
+    "RGUKT Basar — Keeline": {
+      "url": "https://hub.rgukt.ac.in/hub/default/download/notice.upload_attach.ad06b3f4e1fba252.4b65656c696e652d4a444e2d31302e30342e323032362e706466#page=1",
+      "pages": [
+        "B.Tech (EEE / ECE)\nPreferred CGPA: Above 8"
+      ]
+    },
+    "RGUKT Basar — VELTRIK.EV": {
+      "url": "https://hub.rgukt.ac.in/hub/default/download/notice.upload_attach.b35d2327ce802d08.566c7472696b2e45562d4a444e2d32382e30332e323032362e706466#page=1",
+      "pages": [
+        "ECE\nEEE\nMechanical (Core)\n2026 graduating students\nMinimum CGPA: 7.5\nNo active backlogs as of March 2026"
+      ]
+    },
+    "RGUKT Basar — Tech Mahindra": {
+      "url": "https://hub.rgukt.ac.in/hub/tnp/download/notice.upload_attach.9b1f009e71b1e955.546563686d323032354a442d31372d30342d323032352e706466#page=1",
+      "pages": [
+        "in 2025 without any backlog\n65 % or 6.5 CGPA"
+      ]
+    },
+    "RGUKT Basar — POSIDEX": {
+      "url": "https://hub.rgukt.ac.in/hub/academic/download/notice.upload_attach.bb97d18d9a01f086.506f7369646578202d204a444e202d2032302e30312e323032362e706466#page=1",
+      "pages": [
+        "Graduating Batch – 2026\nNo active backlogs at the time of selection"
+      ]
+    },
+    "RGUKT Basar — 10000coders": {
+      "url": "https://hub.rgukt.ac.in/hub/default/download/notice.upload_attach.aa0ead70903b1ee3.3130303030636f64657273204a444e2d726576697365642d31392e31312e323032352e706466#page=1",
+      "pages": [
+        "Revised CGPA Cutoff: Minimum 6.0 CGPA"
+      ]
+    }
+  },
+  "drives": {
+    "Keeline": {
+      "sources": [
+        "RGUKT Basar — Keeline"
+      ],
+      "rules": [
+        {
+          "field": "branch",
+          "value": [
+            "EEE",
+            "ECE"
+          ],
+          "source": "RGUKT Basar — Keeline",
+          "page": 1,
+          "quote": "B.Tech (EEE / ECE)"
+        }
+      ],
+      "manual_review": "The notice also mentions a mandatory service agreement and a scholarship preference; these are outside the profile.",
+      "preferences": [
+        {
+          "field": "cgpa",
+          "value": "8",
+          "source": "RGUKT Basar — Keeline",
+          "page": 1,
+          "quote": "Preferred CGPA: Above 8"
+        }
+      ]
+    },
+    "VELTRIK.EV": {
+      "sources": [
+        "RGUKT Basar — VELTRIK.EV"
+      ],
+      "rules": [
+        {
+          "field": "branch",
+          "value": [
+            "ECE",
+            "EEE",
+            "ME"
+          ],
+          "source": "RGUKT Basar — VELTRIK.EV",
+          "page": 1,
+          "quote": "ECE EEE Mechanical (Core)"
+        },
+        {
+          "field": "year",
+          "value": [
+            2026
+          ],
+          "source": "RGUKT Basar — VELTRIK.EV",
+          "page": 1,
+          "quote": "2026 graduating students"
+        },
+        {
+          "field": "cgpa",
+          "value": "7.5",
+          "source": "RGUKT Basar — VELTRIK.EV",
+          "page": 1,
+          "quote": "Minimum CGPA: 7.5"
+        },
+        {
+          "field": "backlogs",
+          "value": 0,
+          "source": "RGUKT Basar — VELTRIK.EV",
+          "page": 1,
+          "quote": "No active backlogs as of March 2026"
+        }
+      ]
+    },
+    "Tech Mahindra": {
+      "sources": [
+        "RGUKT Basar — Tech Mahindra"
+      ],
+      "rules": [
+        {
+          "field": "year",
+          "value": [
+            2025
+          ],
+          "source": "RGUKT Basar — Tech Mahindra",
+          "page": 1,
+          "quote": "in 2025 without any backlog"
+        },
+        {
+          "field": "backlogs",
+          "value": 0,
+          "source": "RGUKT Basar — Tech Mahindra",
+          "page": 1,
+          "quote": "in 2025 without any backlog"
+        },
+        {
+          "field": "cgpa",
+          "value": "6.5",
+          "source": "RGUKT Basar — Tech Mahindra",
+          "page": 1,
+          "quote": "65 % or 6.5 CGPA"
+        }
+      ],
+      "manual_review": "Academic history, degree documentation, and the course list need review. The CGPA check covers only the profile’s current degree."
+    },
+    "POSIDEX": {
+      "sources": [
+        "RGUKT Basar — POSIDEX"
+      ],
+      "rules": [
+        {
+          "field": "year",
+          "value": [
+            2026
+          ],
+          "source": "RGUKT Basar — POSIDEX",
+          "page": 1,
+          "quote": "Graduating Batch – 2026"
+        },
+        {
+          "field": "backlogs",
+          "value": 0,
+          "source": "RGUKT Basar — POSIDEX",
+          "page": 1,
+          "quote": "No active backlogs at the time of selection"
+        }
+      ],
+      "manual_review": "Verify school marks, eligible course and branch, and the notice’s percentage/CGPA wording against official records."
+    },
+    "10000coders": {
+      "sources": [
+        "RGUKT Basar — 10000coders"
+      ],
+      "rules": [
+        {
+          "field": "cgpa",
+          "value": "6.0",
+          "source": "RGUKT Basar — 10000coders",
+          "page": 1,
+          "quote": "Revised CGPA Cutoff: Minimum 6.0 CGPA"
+        }
+      ],
+      "manual_review": "Verify final-year B.Tech enrollment and the two-step application procedure; the excerpts provide no backlog rule."
+    }
+  }
+}

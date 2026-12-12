@@ -1,0 +1,150 @@
+{
+  "train": [
+    [
+      "Only 2026 graduates may register.",
+      1
+    ],
+    [
+      "CSE and IT branches can apply.",
+      1
+    ],
+    [
+      "Minimum CGPA is 7.0.",
+      1
+    ],
+    [
+      "Applicants must have zero active backlogs.",
+      1
+    ],
+    [
+      "Eligible candidates must be from the 2025 batch.",
+      1
+    ],
+    [
+      "An aggregate of 70 percent is required.",
+      1
+    ],
+    [
+      "At least 7.5 CGPA is mandatory.",
+      1
+    ],
+    [
+      "The drive allows one active backlog.",
+      1
+    ],
+    [
+      "BCA and MCA candidates are eligible.",
+      1
+    ],
+    [
+      "Application is limited to students graduating this summer.",
+      1
+    ],
+    [
+      "A degree in computer engineering is required.",
+      1
+    ],
+    [
+      "Applicants with pending subjects cannot apply.",
+      1
+    ],
+    [
+      "Registration closes on Friday.",
+      0
+    ],
+    [
+      "The discussion will be online.",
+      0
+    ],
+    [
+      "Bring your signed resume and photo ID.",
+      0
+    ],
+    [
+      "Candidates can report to the main hall.",
+      0
+    ],
+    [
+      "The recruitment team will email a schedule.",
+      0
+    ],
+    [
+      "The stipend will be paid monthly.",
+      0
+    ],
+    [
+      "Select a time slot in the portal.",
+      0
+    ],
+    [
+      "The online test lasts one hour.",
+      0
+    ],
+    [
+      "Information for eligible attendees will be emailed.",
+      0
+    ],
+    [
+      "A copy of the CGPA transcript must be uploaded.",
+      0
+    ],
+    [
+      "The graduation ceremony venue has changed.",
+      0
+    ],
+    [
+      "Branches should nominate one contact person.",
+      0
+    ]
+  ],
+  "test": [
+    [
+      "Students owing even a single paper are barred from the hiring event.",
+      1
+    ],
+    [
+      "Only mechanical engineering majors qualify.",
+      1
+    ],
+    [
+      "The academic floor for consideration is 8.25 out of ten.",
+      1
+    ],
+    [
+      "Applicants must finish their degree during calendar year 2027.",
+      1
+    ],
+    [
+      "CGPA below 6.8 disqualifies the applicant.",
+      1
+    ],
+    [
+      "No more than two backlogs are permitted at application.",
+      1
+    ],
+    [
+      "The coding link opens at half past nine.",
+      0
+    ],
+    [
+      "Update your CGPA on the portal for reporting purposes.",
+      0
+    ],
+    [
+      "The eligible candidates list will be posted tomorrow.",
+      0
+    ],
+    [
+      "Meet the interviewers in Room 402.",
+      0
+    ],
+    [
+      "A help desk will assist candidates with login issues.",
+      0
+    ],
+    [
+      "The written test has two sections.",
+      0
+    ]
+  ]
+}
